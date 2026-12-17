@@ -1,2 +1,8 @@
 /manim/
 /benchmarker/jonathan/
+
+# 2026-12-18 cleanup
+__pycache__/
+.ipynb_checkpoints/
+/out/
+.venv/
